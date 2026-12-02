@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["HardwareTransport"],"fn":["config_from_wizard_choice","discover_hardware","recommended_wizard_default"],"mod":["catalog","peripherals","registry","transport","util"],"struct":["DiscoveredDevice","HardwareConfig"]};
